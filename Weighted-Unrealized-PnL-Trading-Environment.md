@@ -36,7 +36,7 @@ where *r<sub>i</sub>* is the *unrealized PnL reward* at *t<sub>i</sub>* time ins
 
 ### Note
 
-Given that future rewards rewards are not discounted, normalization of weights gives the same property as the *unrealized PnL* of having the same sum as that of *realized PnL* reward at the end of the episode.</br>
+Given that future rewards rewards are not discounted, normalization of weights gives the same property **(in the limites of large horizon)** as the *unrealized PnL* of having the same sum as that of *realized PnL* reward at the end of the episode.</br>
 **This guarantees convergence to optimal policy.**
 
 ## Usage
